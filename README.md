@@ -1,7 +1,7 @@
 # Larawhat — WhatsApp Cloud API for Laravel
 
-[![Latest Version](https://img.shields.io/packagist/v/larawhat/larawhat.svg)](https://packagist.org/packages/larawhat/larawhat)
-[![PHP Version](https://img.shields.io/packagist/php-v/larawhat/larawhat.svg)](https://php.net)
+[![Latest Version](https://img.shields.io/packagist/v/amsaid/larawhat.svg)](https://packagist.org/packages/amsaid/larawhat)
+[![PHP Version](https://img.shields.io/packagist/php-v/amsaid/larawhat.svg)](https://php.net)
 [![Laravel](https://img.shields.io/badge/Laravel-11%20|%2012%20|%2013-red.svg)](https://laravel.com)
 
 A Laravel package for the **WhatsApp Cloud API** (Meta). Send messages, manage templates, handle incoming webhooks, and control your business profile — all with a clean, fluent Laravel interface.
@@ -14,7 +14,7 @@ A Laravel package for the **WhatsApp Cloud API** (Meta). Send messages, manage t
 ## Installation
 
 ```bash
-composer require larawhat/larawhat
+composer require amsaid/larawhat
 ```
 
 Publish the configuration file:
